@@ -4,6 +4,9 @@ A snake game with a particular subtility.
 ## Description
 A two-headed snake game where both ends act as heads, with the ability to switch movement direction between heads.
 
+## STATUS
+STILL IN PROGRESS
+
 ## Author
 - Dohemeto Bonaventure
 
@@ -12,6 +15,9 @@ A two-headed snake game where both ends act as heads, with the ability to switch
 
 ## Structure
 
+Voici la structure du projet :
+
+```text
 Snake-Gang/
 ├── CMakeLists.txt
 ├── README.md
